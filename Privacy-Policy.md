@@ -38,12 +38,12 @@ Wiz Teach / Wiz Teach Lite
 
  The goal of this application is to teach English easily to the Arabic language learners
 
-_ ** Policies and authorities used by this application from your device ** _
+_**_ ** Policies and authorities used by this application from your device ** _**_
 
  
 
 
-_ ** Permissions This program ** _
+_**_ ** Permissions This program ** _**_
 
 Internet :
 The application includes an Internet property and its sole and primary purpose is to display advertisements
