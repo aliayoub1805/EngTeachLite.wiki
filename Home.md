@@ -33,8 +33,7 @@ aliayoub_1987@windowslive.com
 
 Policies and privacy
 
-Implementation
-Wiz Teach / Wiz Teach Lite
+Eng Teach / Eng Teach Lite
 
  The goal of this application is to teach English easily to the Arabic language learners
 
